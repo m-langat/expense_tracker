@@ -1,4 +1,5 @@
 import './App.css'
+import ExpenseTraclerForm from './components/ExpenseTrackerForm'
 
 function App() {
   
@@ -7,10 +8,10 @@ function App() {
       
       <h1>Expense Tracker</h1>
       <div className="card">
-        
         <p>
           A simple way to track your expenses.
         </p>
+        <ExpenseTraclerForm />
       </div>
     </>
   )
