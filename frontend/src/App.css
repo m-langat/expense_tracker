@@ -40,3 +40,43 @@
 .read-the-docs {
   color: #888;
 }
+.form {
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: left;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 1rem;
+}
+.form-control {
+  margin-bottom: .5rem;
+  text-align: left;
+}
+.form-group {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+input {
+  width: 100%;
+  padding: 0.5rem;
+  box-sizing: border-box;
+  border-radius: 5px;
+}
+
+.btn {
+  background-color: #4c57af;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;;
+}
+.form-title {
+  text-align: center;
+  margin-bottom: .5rem;
+}
