@@ -1,7 +1,6 @@
 import express from "express";
 import cors from "cors";
 import mongoose from "mongoose";
-import records from "./routes/record.js"
 
 const PORT = process.env.PORT || 5050;
 const app =  express();
@@ -22,6 +21,18 @@ const expenseTrackerSchema = new mongoose.Schema({
 const Expense = mongoose.model("expense", expenseTrackerSchema);
 
 app.use("/record");
+
+//routes
+app.post("/expenses", async (req, res) => {
+	const expenseData = req.body;
+	try {
+		const newExpense = new Expense(expenseData);
+		await newExpense.save();
+		res.status(201).json(newExpense);
+	} catch (error) {
+		res.status(500).json({ message: "Error adding expense", error });
+	}
+}
 
 
 //start the express server
