@@ -32,11 +32,20 @@ app.post("/expenses", async (req, res) => {
 	} catch (error) {
 		res.status(500).json({ message: "Error adding expense", error });
 	}
-}
+});
+
+app.get("/expenses", async (req, res) => {
+	try {
+		const expenses = await Expense.find().sort({ date: -1 });
+		res.status(200).json(expenses);
+	} catch (error) {
+		res.status(500).json({ message: "Error fetching expenses", error });
+	}
+});	""
 
 
 //start the express server
-app.listed(PORT, () => {
+app.listen(PORT, () => {
 	console.log(`Server listening on port ${PORT}`);
 });
 
