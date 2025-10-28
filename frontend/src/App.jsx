@@ -7,10 +7,10 @@ function App() {
     <>
       
       <h1>Expense Tracker</h1>
-      <div className="card">
         <p>
           A simple way to track your expenses.
         </p>
+      <div className="card">
         <ExpenseTraclerForm />
       </div>
     </>

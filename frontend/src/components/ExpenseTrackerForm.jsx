@@ -15,7 +15,7 @@ export default function ExpenseTraclerForm() {
             date: new Date(date),
         };
 
-        axios.post('http://localhost:5000/expenses', expenseData)
+        axios.post('http://localhost:5050/expenses', expenseData)
             .then(response => {
                 console.log('Expense added:', response.data);
                 setTitle('');

@@ -20,7 +20,7 @@ const expenseTrackerSchema = new mongoose.Schema({
 
 const Expense = mongoose.model("expense", expenseTrackerSchema);
 
-app.use("/record");
+//app.use("/record");
 
 //routes
 app.post("/expenses", async (req, res) => {
