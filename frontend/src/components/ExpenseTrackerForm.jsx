@@ -2,10 +2,11 @@
 import axios from 'axios';
 import {useState} from 'react';
 
-export default function ExpenseTraclerForm() {
+export default function ExpenseTraclerForm(props) {
     const [title, setTitle] = useState('');
     const [amount, setAmount] = useState('');
     const [date, setDate] = useState('');   
+    const { updateExpenses } = props;
 
     const handleSubmit = (e) => {
         e.preventDefault();
@@ -21,6 +22,7 @@ export default function ExpenseTraclerForm() {
                 setTitle('');
                 setAmount('');
                 setDate('');
+                updateExpenses(response.data);
             })
             .catch(error => {
                 console.error('There was an error adding the expense!', error);
