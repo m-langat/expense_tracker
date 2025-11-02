@@ -35,6 +35,9 @@
 
 .card {
   padding: 2em;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
 }
 
 .read-the-docs {
@@ -82,22 +85,32 @@ input {
 }
 
 .expenses {
-  max-width: 600px;
-  margin: 2rem auto; 
+  margin: 0 auto; 
 }
 .expense-item {
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
+  -ms-flex-align: start;
   padding: 0.5rem;
   border-bottom: 1px solid #ccc;
 }
 .expense-item:nth-child(even) {
   background-color: #f9f9f9;
 }
+.expense-title {
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: -0.5rem;
+}
+.expense-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 .date {
   font-weight: bold;
 }
 .amount {
   color: #4c57af;
-  font-weight: bold;
 }
